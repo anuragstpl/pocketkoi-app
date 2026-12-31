@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.pocketkoi/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.pocketkoi/.MainActivity
+TotalTime: 1949
+WaitTime: 1962
+Complete

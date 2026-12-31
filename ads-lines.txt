@@ -1,0 +1,20 @@
+12-31 06:22:43.396  1517  3213 I Ads     : Parental control value is stale. Refreshing.
+12-31 06:22:43.396  1517  3213 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-31 06:22:43.397  1517  3213 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-31 06:22:44.041   537   537 E IPCThreadState: Binder transaction failure: 169317/29189/-3
+12-31 06:22:44.069  1141  1459 I IPCThreadState: oneway function results for code 2 on binder at 0x742892ef3340 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 06:22:44.173   537  2850 E IPCThreadState: Binder transaction failure: 169425/29189/-3
+12-31 06:22:45.022  3964  4282 I Ads     : This request is sent from a test device.
+12-31 06:22:45.232  3964  4285 W Ads     : Invoke Firebase method getInstance error.
+12-31 06:22:45.233  3964  4285 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-31 06:22:45.318  3964  4282 I Ads     : This request is sent from a test device.
+12-31 06:22:45.326  3964  4286 W Ads     : Not retrying to fetch app settings
+12-31 06:22:45.458  3964  4256 W Ads     : Not retrying to fetch app settings
+12-31 06:22:45.531  3964  4282 I Ads     : This request is sent from a test device.
+12-31 06:22:45.771  3964  4287 W Ads     : Not retrying to fetch app settings
+12-31 06:22:47.003  1709  2037 D BluetoothHeadset: Binding service...
+12-31 06:22:47.151  1709  4439 D BluetoothHeadset: Proxy object connected
+12-31 06:22:47.152  1709  1709 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-31 06:22:47.720  1101  4509 D LocalBluetoothProfileManager: Adding local HEADSET profile
+12-31 06:22:47.720  1101  4509 D BluetoothHeadset: Binding service...
+12-31 06:22:47.792  1463  4541 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
