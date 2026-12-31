@@ -149,8 +149,8 @@ export class Pond {
     this.night = hour >= 19 || hour < 6;
     const evening = hour >= 17 && hour < 19;
     this.scene.background = new THREE.Color(this.night ? "#0B1A1C" : "#2D4A2E");
-    this.hemi = new THREE.HemisphereLight(this.night ? "#8FA9C8" : "#FFFFFF", this.night ? "#1C2A24" : "#4F6B3A", this.night ? 0.55 : 1.35);
-    this.sun = new THREE.DirectionalLight(evening ? "#FFC690" : this.night ? "#9FB7FF" : "#FFF6E6", this.night ? 0.45 : 1.5);
+    this.hemi = new THREE.HemisphereLight(this.night ? "#9FB6D6" : "#FFFFFF", this.night ? "#24362C" : "#4F6B3A", this.night ? 0.85 : 1.35);
+    this.sun = new THREE.DirectionalLight(evening ? "#FFC690" : this.night ? "#B4C8FF" : "#FFF6E6", this.night ? 0.7 : 1.5);
     this.sun.position.set(-6, 14, 5);
     this.scene.add(this.hemi, this.sun);
 
@@ -229,7 +229,7 @@ export class Pond {
     floorGeo.rotateX(-Math.PI / 2);
     this.floor = this.add(
       new THREE.ShaderMaterial({
-        uniforms: { map: { value: pebbles }, time: { value: 0 }, dim: { value: this.night ? 0.45 : 1.0 } },
+        uniforms: { map: { value: pebbles }, time: { value: 0 }, dim: { value: this.night ? 0.62 : 1.0 } },
         vertexShader: "varying vec2 vP; void main(){ vP = position.xz; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
         fragmentShader: `uniform sampler2D map; uniform float time; uniform float dim; varying vec2 vP;
           float cell(vec2 p){ vec2 q = p + vec2(sin(p.y*1.3+time*0.6), cos(p.x*1.1-time*0.5))*0.35; vec2 f = fract(q) - 0.5; return length(f); }
