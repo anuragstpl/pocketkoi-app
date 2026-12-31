@@ -118,3 +118,6 @@ h2 { font-size: 23px; }
 .offer small { display: block; color: var(--muted); font-size: 13px; }
 .offer.deco { padding: 14px; }
 .maxed { font-weight: 700; color: var(--good); padding: 0 8px; white-space: nowrap; }
+/* menu buttons side by side on one line: let them share the width, and drop their icons on narrow phones */
+.row > .btn.wide { flex: 1 1 0; min-width: 0; padding: 0 8px; }
+@media (max-width: 400px) { .row > .btn.wide > span:first-child:has(> svg) { display: none; } .row:has(> .btn.wide) { gap: 8px; } }
